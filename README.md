@@ -2,47 +2,51 @@
 
 ![image](https://github.com/user-attachments/assets/ebe281d3-8071-47c1-8a0d-84d517bf453e)
 
-**Devoir 2 : Réaliser une mise en page responsive** (Devoir réalisé dans le cadre de la formation webmaster - ESECAD)
+## Présentation du projet
 
-## Objectifs
+Projet réalisé dans le cadre de la formation Webmaster à l'ESECAD.
 
-- Utiliser les media queries
-- maîtriser les grilles fluides
-- maîtriser les médias fluides
-- intégrer les résolutions
-- utiliser les transitions
+L'objectif était de créer et d'intégrer un site web responsive à partir de maquettes graphiques et d'un cahier des charges technique.
 
-## Consignes
+Ce projet repose sur l'utilisation de grilles fluides, de media queries et de transitions CSS afin d'adapter l'interface aux différentes tailles d'écran.
 
-1 - Menu plein écran sur tous les formats
+## Fonctionnalités développées
 
-2 - On utilise une grille fluide en base 12. Il s’agit donc de dire si les blocs font 4/12, 6/12, 12/12, etc., ce qui est facile à retrouver visuellement.
+- Intégration d'un site web en HTML et CSS.
+- Création d'une grille fluide sur 12 colonnes.
+- Adaptation de l'affichage aux différentes résolutions.
+- Intégration de médias fluides.
+- Création d'un menu hamburger plein écran.
+- Mise en place de transitions CSS.
+- Création d'effets visuels au survol.
+- Intégration d'un formulaire de contact.
+- Intégration d'une police personnalisée.
+- Respect de la charte graphique fournie.
 
-En revanche, on a des tailles maximums :
+## Technologies et outils utilisés
 
-![image](https://github.com/user-attachments/assets/1d5ed806-6552-4db0-909e-00d8c298b4e9)
+- HTML5
+- CSS3
+- Media Queries
+- CSS Transitions
+- Police Ubuntu
+- Git et GitHub
+- GitHub Pages
 
-3 - Couleurs
+## Compétences mobilisées
 
-![image](https://github.com/user-attachments/assets/3a2862e3-6772-435f-94f9-8c581186f22c)
+- Intégration web à partir de maquettes graphiques.
+- Responsive Design.
+- Création de mises en page fluides.
+- Adaptation des médias aux différentes tailles d'écran.
+- Utilisation des unités de mesure relatives.
+- Création de transitions et d'effets visuels.
+- Respect d'un cahier des charges.
+- Organisation des ressources du projet.
+- Versionnement du code source.
+- Déploiement d'un site web statique.
 
-Roll-over
+## Installation
 
-![image](https://github.com/user-attachments/assets/aa1c0797-ecf0-4f24-853d-8c743f1c1b0c)
-
-4 - Menu burger
-
-![image](https://github.com/user-attachments/assets/1b1e916d-d2f5-4e39-bc88-663db51f6a20)
-
-
-5 - Police
-
-Utiliser la police Ubuntu en l’important dans le CSS : https://fonts.google.com/specimen/Ubuntu?selection.family=Ubuntu
-
-On travaille avec une unité relative, les équivalents pixels sont :
-- police globale 16 px
-- une hauteur de ligne de 1.25
-
-## Réalisation
-
-[Le site "d-Angle" final en ligne](https://vanessafauvet.github.io/d-angle/)
+1. Cloner ou télécharger ce dépôt.
+2. Ouvrir le fichier `index.html` dans un navigateur web.
